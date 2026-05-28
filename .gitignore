@@ -1,0 +1,11 @@
+node_modules
+out
+dist
+dist-electron
+.vite
+*.log
+.DS_Store
+Thumbs.db
+ai-settings.json
+zeson-ai-settings.json
+.zeson-local*
